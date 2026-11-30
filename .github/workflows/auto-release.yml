@@ -17,4 +17,5 @@ jobs:
       # the reusable, so an operator choosing minor/major silently got
       # patch. The canonical shim (pleme-io/shikumi) always had this.
       bump-type: ${{ inputs.bump-type || 'patch' }}
+      semver-check: true
     secrets: inherit
